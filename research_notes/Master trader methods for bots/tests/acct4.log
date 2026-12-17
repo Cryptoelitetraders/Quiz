@@ -1,0 +1,25 @@
+A  L1 only                                           median +11.7%/yr  5-95% [+9.3, +14.2]  median fall -19.1%
+B  L1 + panic + crypto                               median +12.6%/yr  5-95% [+11.4, +14.6]  median fall -17.8%
+C  B + new-high trend                                median +12.5%/yr  5-95% [+8.9, +13.4]  median fall -19.3%
+D  C + index RSI(2) + deep oversold                  median +10.7%/yr  5-95% [+9.0, +16.0]  median fall -20.7%
+E  D + all other quick rules                         median +10.3%/yr  5-95% [+8.4, +13.0]  median fall -20.3%
+--- book D in detail (one run), and its random twin
+D                                             +10.8%/yr total  +67.2% fall  -19.6% months+  66% avg mo +0.91% worst mo -7.8% invested  81% trades  715 | 21:+0 22:-10 23:+25 24:+18 25:+15 26:+9
+     profit by family: L1:+4608 L3:+474 L4:+217 L5:+351 L6:+127 S1:+287 S5:+652
+D twin (random picks, same days, same exits)         median +6.1%/yr  5-95% [+1.6, +11.6]  median fall -19.9%
+   share of twins beating real median: 0.13333333333333333
+--- quick rules alone at lower costs (US round trip 0.10% instead of 0.30%)
+  cost 0.3%  S1 index RSI(2)<5            +0.9%/yr  fall -1.3%  invested 2%  months+ 31%
+  cost 0.3%  S2a Double 7s                +0.7%/yr  fall -3.8%  invested 8%  months+ 48%
+  cost 0.3%  S3 sector RSI(5)             -0.4%/yr  fall -4.4%  invested 8%  months+ 44%
+  cost 0.3%  S4 loser basket top 10       -2.7%/yr  fall -13.6%  invested 18%  months+ 38%
+  cost 0.3%  S5 deep oversold stocks      +0.9%/yr  fall -4.8%  invested 9%  months+ 59%
+  cost 0.3%  S6 failed breakdown          -0.2%/yr  fall -5.8%  invested 6%  months+ 43%
+  cost 0.3% S1 at 30% + S5 6 slots of 10%      +3.2%/yr total  +17.2% fall   -9.1% months+  59% avg mo +0.28% worst mo -3.3% invested  26% trades  708 | 21:-0 22:+3 23:+4 24:+7 25:-1 26:+3
+  cost 0.1%  S1 index RSI(2)<5            +1.3%/yr  fall -1.1%  invested 2%  months+ 38%
+  cost 0.1%  S2a Double 7s                +1.8%/yr  fall -2.8%  invested 8%  months+ 54%
+  cost 0.1%  S3 sector RSI(5)             +0.4%/yr  fall -3.7%  invested 8%  months+ 49%
+  cost 0.1%  S4 loser basket top 10       +1.4%/yr  fall -5.7%  invested 18%  months+ 49%
+  cost 0.1%  S5 deep oversold stocks      +1.9%/yr  fall -3.9%  invested 9%  months+ 67%
+  cost 0.1%  S6 failed breakdown          +0.6%/yr  fall -4.2%  invested 6%  months+ 48%
+  cost 0.1% S1 at 30% + S5 6 slots of 10%      +6.4%/yr total  +36.4% fall   -8.4% months+  62% avg mo +0.53% worst mo -3.0% invested  26% trades  708 | 21:-0 22:+5 23:+7 24:+11 25:+2 26:+7

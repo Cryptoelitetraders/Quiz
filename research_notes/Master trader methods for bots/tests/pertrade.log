@@ -1,0 +1,33 @@
+L1 oversold turn-up (no stop)          n=  391 win=77% net=+4.70% gross=+5.02% days=71 H1=+3.94%(197) H2=+5.47%(194) worst=-53.20% wks=118 | twin-day +2.99% [+2.08%,+3.84%] win 68% p=0.00 | twin-date +2.28% [+1.48%,+3.17%] win 66% p=0.00
+L1 with 3-ATR stop                     n=  426 win=74% net=+3.91% gross=+4.23% days=63 H1=+2.90%(215) H2=+4.95%(211) worst=-32.77% wks=124 | twin-day +2.06% [+1.23%,+2.98%] win 66% p=0.00 | twin-date +1.33% [+0.52%,+2.26%] win 64% p=0.00
+L1 without Elder skip                  n=  547 win=76% net=+4.75% gross=+5.06% days=78 H1=+4.11%(268) H2=+5.36%(279) worst=-56.59% wks=138 | twin-day +3.14% [+2.42%,+3.86%] win 69% p=0.00 | twin-date +2.30% [+1.65%,+2.97%] win 66% p=0.00
+L1 overbought-only exit                n=  370 win=69% net=+6.32% gross=+6.64% days=128 H1=+4.69%(183) H2=+7.92%(187) worst=-36.84% wks=119 | twin-day +3.83% [+2.59%,+5.01%] win 67% p=0.00 | twin-date +3.39% [+2.16%,+4.47%] win 69% p=0.00
+L2 pullback in uptrend                 n=  684 win=30% net=+1.54% gross=+1.84% days=49 H1=+1.42%(320) H2=+1.64%(364) worst=-44.28% wks=195 | twin-day +0.83% [+0.26%,+1.46%] win 45% p=0.02 | twin-date +0.70% [+0.00%,+1.37%] win 45% p=0.03
+L4 weekly new-high trend               n=  531 win=38% net=+3.82% gross=+4.14% days=135 H1=+3.82%(267) H2=+3.83%(264) worst=-25.12% wks=179 | twin-day +2.06% [+0.44%,+4.32%] win 37% p=0.10 | twin-date +1.97% [+0.31%,+4.26%] win 38% p=0.08
+L6 crypto 200-week probe               n=    7 win=71% net=+26.78% gross=+28.05% days=109 H1=+9.21%(4) H2=+50.21%(3) worst=-18.68% wks=7 | twin-date +3.93% [-15.26%,+28.04%] win 60% p=0.06
+L3 index panic (VIX 30)                n=   10 win=70% net=+12.54% gross=+12.87% days=127 H1=-1.39%(2) H2=+16.02%(8) worst=-5.63% wks=5 | twin-date +3.83% [-1.91%,+10.25%] win 61% p=0.01
+L5 crypto trend 20-day                 n=  129 win=33% net=+2.13% gross=+3.16% days=14 H1=+4.17%(65) H2=+0.06%(64) worst=-18.94% wks=76 | twin-date -0.02% [-1.61%,+1.81%] win 31% p=0.01
+L5 crypto trend 30-day                 n=   80 win=39% net=+6.24% gross=+7.31% days=22 H1=+10.33%(41) H2=+1.94%(39) worst=-16.68% wks=51 | twin-date +1.86% [-2.11%,+7.38%] win 31% p=0.10
+L5 crypto trend 60-day                 n=   44 win=43% net=+7.13% gross=+8.20% days=41 H1=+14.83%(21) H2=+0.09%(23) worst=-19.50% wks=28 | twin-date -0.92% [-4.56%,+4.72%] win 28% p=0.01
+S1 index RSI(2)<5                      n=   63 win=65% net=+0.49% gross=+0.79% days=4 H1=+0.13%(21) H2=+0.67%(42) worst=-6.76% wks=39 | twin-date -0.20% [-0.55%,+0.12%] win 47% p=0.00
+S1 index RSI(2)<10                     n=  125 win=67% net=+0.24% gross=+0.54% days=5 H1=-0.03%(41) H2=+0.37%(84) worst=-6.76% wks=72 | twin-date -0.18% [-0.39%,+0.07%] win 47% p=0.00
+S2a Double 7s                          n=  182 win=64% net=+0.13% gross=+0.43% days=5 H1=-0.10%(65) H2=+0.27%(117) worst=-9.11% wks=102 | twin-date -0.08% [-0.34%,+0.16%] win 57% p=0.08
+S2b cumulative RSI                     n=  121 win=64% net=+0.14% gross=+0.44% days=5 H1=-0.13%(43) H2=+0.28%(78) worst=-9.30% wks=73 | twin-date -0.07% [-0.38%,+0.25%] win 58% p=0.16
+S3 sector RSI(5)                       n=  305 win=57% net=-0.19% gross=+0.11% days=7 H1=-0.45%(118) H2=-0.03%(187) worst=-9.97% wks=121 | twin-day -0.29% [-0.47%,-0.12%] win 55% p=0.18 | twin-date -0.14% [-0.34%,+0.08%] win 57% p=0.69
+S4 loser basket top 10                 n= 2359 win=56% net=-0.11% gross=+0.19% days=3 H1=-0.13%(1164) H2=-0.09%(1195) worst=-32.67% wks=260 | twin-day -0.10% [-0.19%,-0.02%] win 52% p=0.57 | twin-date -0.15% [-0.25%,-0.04%] win 53% p=0.25
+S4 loser basket top 5                  n= 1211 win=56% net=-0.01% gross=+0.29% days=3 H1=-0.08%(597) H2=+0.06%(614) worst=-32.67% wks=260 | twin-day -0.10% [-0.24%,+0.00%] win 53% p=0.08 | twin-date -0.16% [-0.31%,-0.01%] win 53% p=0.05
+S5 deep oversold stocks                n=  953 win=61% net=+0.24% gross=+0.55% days=7 H1=+0.09%(436) H2=+0.37%(517) worst=-27.98% wks=205 | twin-day +0.05% [-0.16%,+0.23%] win 59% p=0.03 | twin-date -0.07% [-0.27%,+0.15%] win 60% p=0.01
+S6 failed breakdown                    n= 1269 win=49% net=+0.10% gross=+0.40% days=5 H1=+0.24%(631) H2=-0.04%(638) worst=-19.69% wks=241 | twin-day -0.04% [-0.20%,+0.11%] win 45% p=0.05 | twin-date -0.18% [-0.33%,-0.01%] win 43% p=0.00
+S1 index RSI(2)<5 [at close]           n=   63 win=78% net=+0.52% gross=+0.83% days=4 H1=+0.05%(21) H2=+0.76%(42) worst=-4.86% wks=42 | twin-date -0.19% [-0.52%,+0.14%] win 47% p=0.00
+S1 index RSI(2)<10 [at close]          n=  126 win=70% net=+0.33% gross=+0.63% days=5 H1=+0.04%(42) H2=+0.48%(84) worst=-6.57% wks=76 | twin-date -0.19% [-0.42%,+0.03%] win 48% p=0.00
+S2a Double 7s [at close]               n=  187 win=70% net=+0.12% gross=+0.42% days=6 H1=-0.08%(66) H2=+0.24%(121) worst=-7.93% wks=103 | twin-date -0.01% [-0.28%,+0.22%] win 64% p=0.20
+S2b cumulative RSI [at close]          n=  123 win=69% net=+0.22% gross=+0.52% days=5 H1=+0.07%(44) H2=+0.31%(79) worst=-9.34% wks=76 | twin-date -0.03% [-0.35%,+0.26%] win 63% p=0.06
+S3 sector RSI(5) [at close]            n=  310 win=58% net=-0.21% gross=+0.09% days=7 H1=-0.38%(120) H2=-0.11%(190) worst=-9.89% wks=130 | twin-day -0.26% [-0.43%,-0.12%] win 59% p=0.32 | twin-date -0.12% [-0.31%,+0.08%] win 63% p=0.79
+S4 loser basket top 10 [at close]      n= 2393 win=59% net=-0.08% gross=+0.22% days=5 H1=-0.14%(1188) H2=-0.03%(1205) worst=-26.26% wks=260 | twin-day -0.13% [-0.22%,-0.05%] win 54% p=0.21 | twin-date -0.14% [-0.23%,-0.04%] win 55% p=0.20
+S4 loser basket top 5 [at close]       n= 1223 win=59% net=+0.03% gross=+0.33% days=5 H1=-0.06%(608) H2=+0.12%(615) worst=-24.40% wks=260 | twin-day -0.12% [-0.25%,+0.01%] win 54% p=0.01 | twin-date -0.14% [-0.27%,-0.01%] win 55% p=0.02
+S5 deep oversold stocks [at close]     n=  955 win=66% net=+0.36% gross=+0.66% days=7 H1=+0.21%(438) H2=+0.49%(517) worst=-24.08% wks=202 | twin-day +0.04% [-0.16%,+0.22%] win 63% p=0.01 | twin-date -0.06% [-0.27%,+0.13%] win 64% p=0.00
+S6 failed breakdown [at close]         n= 1298 win=48% net=+0.06% gross=+0.36% days=5 H1=+0.18%(646) H2=-0.06%(652) worst=-19.10% wks=244 | twin-day -0.04% [-0.19%,+0.10%] win 44% p=0.14 | twin-date -0.16% [-0.30%,+0.02%] win 42% p=0.01
+
+real	1m3.311s
+user	1m2.969s
+sys	0m0.204s

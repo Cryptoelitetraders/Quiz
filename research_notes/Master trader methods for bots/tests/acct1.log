@@ -1,0 +1,27 @@
+--- benchmarks
+Hold SPY                                       +8.9%/yr total  +53.2% fall  -25.4% months+  59% avg mo +0.80% worst mo -9.6% invested 100% trades    0 | 21:+5 22:-19 23:+24 24:+23 25:+16 26:+2
+Hold 60% SPY, 40% cash                         +5.7%/yr total  +31.9% fall  -15.5% months+  59% avg mo +0.49% worst mo -5.4% invested 100% trades    0 | 21:+3 22:-12 23:+14 24:+14 25:+11 26:+1
+Hold QQQ                                      +11.0%/yr total  +68.3% fall  -35.5% months+  57% avg mo +1.04% worst mo -13.6% invested 100% trades    0 | 21:+5 22:-33 23:+54 24:+25 25:+20 26:+4
+--- each rule alone, sized by its own rule
+L1 oversold turn-up (no stop)                  +4.8%/yr total  +26.2% fall   -9.4% months+  62% avg mo +0.40% worst mo -4.0% invested  32% trades  112 | 21:+0 22:-1 23:+15 24:+6 25:+5 26:-0
+L2 pullback in uptrend                         +2.5%/yr total  +12.9% fall   -6.8% months+  48% avg mo +0.21% worst mo -3.2% invested  19% trades  121 | 21:-0 22:-3 23:+6 24:-2 25:+1 26:+11
+L3 index panic (VIX 30)                        +1.2%/yr total   +6.4% fall   -1.0% months+  31% avg mo +0.10% worst mo -0.9% invested   4% trades   10 | 21:+0 22:-0 23:+0 24:+1 25:+3 26:+2
+L4 weekly new-high trend                       -0.2%/yr total   -1.2% fall   -9.8% months+  56% avg mo -0.01% worst mo -3.9% invested  28% trades   58 | 21:+0 22:-2 23:+2 24:+6 25:-2 26:-6
+L6 crypto 200-week probe                       +0.9%/yr total   +4.7% fall   -2.8% months+  25% avg mo +0.08% worst mo -1.0% invested   1% trades    7 | 21:+0 22:-1 23:+1 24:+0 25:+3 26:+0
+S1 index RSI(2)<5                              +0.9%/yr total   +4.7% fall   -1.3% months+  31% avg mo +0.08% worst mo -0.7% invested   2% trades   63 | 21:+0 22:-0 23:-0 24:+2 25:+1 26:+2
+S2a Double 7s                                  +0.7%/yr total   +3.6% fall   -3.8% months+  48% avg mo +0.06% worst mo -1.8% invested   8% trades  182 | 21:+0 22:-2 23:-1 24:+5 25:+3 26:-2
+S2b cumulative RSI                             +0.5%/yr total   +2.4% fall   -3.3% months+  43% avg mo +0.04% worst mo -1.8% invested   5% trades  121 | 21:+0 22:-1 23:-1 24:+3 25:+1 26:-0
+S3 sector RSI(5)                               -0.4%/yr total   -2.1% fall   -4.5% months+  44% avg mo -0.03% worst mo -2.3% invested   8% trades  215 | 21:+0 22:-2 23:-2 24:+0 25:+2 26:-1
+S4 loser basket top 10                         -2.8%/yr total  -13.4% fall  -14.1% months+  39% avg mo -0.23% worst mo -3.0% invested  18% trades 2301 | 21:+0 22:-6 23:+3 24:-6 25:-3 26:-2
+S5 deep oversold stocks                        +0.6%/yr total   +3.1% fall   -4.0% months+  56% avg mo +0.05% worst mo -1.5% invested   9% trades  513 | 21:-0 22:+0 23:+2 24:+2 25:-0 26:-1
+S6 failed breakdown                            -0.1%/yr total   -0.6% fall   -5.5% months+  46% avg mo -0.01% worst mo -1.0% invested   6% trades  825 | 21:+0 22:+1 23:+1 24:+2 25:-1 26:-3
+L5 crypto trend (3 channels)                   +0.5%/yr total   +2.4% fall   -0.9% months+  36% avg mo +0.04% worst mo -0.4% invested   1% trades   79 | 21:-0 22:-0 23:+3 24:+0 25:-0 26:-0
+--- books
+Long-hold book as designed (60% cap)           +8.8%/yr total  +52.2% fall  -18.1% months+  61% avg mo +0.76% worst mo -7.9% invested  57% trades  305 | 21:+0 22:-13 23:+17 24:+7 25:+12 26:+25
+     profit by family: L1:+2869 L2:-274 L3:+87 L4:+2403 L5:+73 L6:+62
+Short-term book as designed (40% cap)          -2.7%/yr total  -12.8% fall  -14.0% months+  48% avg mo -0.21% worst mo -3.9% invested  27% trades 2439 | 21:+1 22:-4 23:+1 24:-1 25:-4 26:-5
+     profit by family: S1:-44 S2a:+76 S2b:+50 S3:-310 S4:-906 S5:-280 S6:+113
+Both books 60/40 as designed                   +5.5%/yr total  +30.9% fall  -24.1% months+  57% avg mo +0.53% worst mo -7.1% invested  79% trades 2261 | 21:+1 22:-18 23:+15 24:+3 25:+12 26:+19
+     profit by family: L1:+2690 L2:-128 L3:+107 L4:+1567 L5:+59 L6:+61 S1:-7 S2a:-12 S2b:+76 S3:-159 S4:-829 S5:-264 S6:-105
+Long-hold book, cap 100%                       +9.3%/yr total  +55.6% fall  -15.5% months+  66% avg mo +0.80% worst mo -6.3% invested  77% trades  421 | 21:+0 22:-8 23:+26 24:+15 25:+8 26:+8
+L1 only, 10 slots of 10%                       +5.3%/yr total  +29.4% fall  -10.4% months+  62% avg mo +0.45% worst mo -4.4% invested  35% trades  113 | 21:+0 22:-1 23:+16 24:+7 25:+5 26:-0
