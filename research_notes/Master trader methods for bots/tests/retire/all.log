@@ -1,0 +1,55 @@
+etf-trend-50d-steady                     n=  291 win=38% net=+0.44% H1=-0.62% H2=+1.88% days=100 | twin same-day +0.74% p=0.70 | twin random-day +0.45% p=0.57 | target 34 stop 167
+etf-trend-100d-steady                    n=  243 win=42% net=+1.61% H1=+0.75% H2=+2.69% days=101 | twin same-day +1.17% p=0.20 | twin random-day +0.37% p=0.03 | target 42 stop 129
+etf-trend-200d-steady                    n=  185 win=42% net=+1.08% H1=-0.10% H2=+2.56% days=100 | twin same-day +0.98% p=0.45 | twin random-day +0.25% p=0.07 | target 24 stop 101
+etf-trend-ensemble-steady                n=  235 win=43% net=+1.55% H1=+0.86% H2=+2.36% days=100 | twin same-day +1.02% p=0.23 | twin random-day +0.55% p=0.07 | target 40 stop 127
+etf-trend-10m-steady                     n=  265 win=36% net=+0.48% H1=-0.40% H2=+1.43% days=90 | twin same-day +0.38% p=0.47 | twin random-day +0.65% p=0.65 | target 47 stop 160
+crypto-trend-high20-steady               n=   65 win=43% net=+6.30% H1=+4.71% H2=+8.52% days=56 | twin same-day +4.31% p=0.13 | twin random-day +2.58% p=0.17 | target 15 stop 28
+crypto-trend-high50-steady               n=   59 win=44% net=+5.67% H1=+7.52% H2=+3.62% days=42 | twin same-day +3.67% p=0.10 | twin random-day +3.78% p=0.30 | target 18 stop 31
+crypto-trend-high100-steady              n=   33 win=42% net=+6.32% H1=+13.83% H2=-2.69% days=51 | twin same-day +7.26% p=0.68 | twin random-day +2.71% p=0.23 | target 9 stop 18
+crypto-trend-high200-steady              n=   27 win=44% net=+7.03% H1=+14.56% H2=-3.92% days=53 | twin same-day +10.08% p=0.78 | twin random-day +0.94% p=0.10 | target 7 stop 12
+crypto-trend-20d-steady                  n=   75 win=37% net=+0.53% H1=+3.34% H2=-2.36% days=55 | twin same-day +1.31% p=0.65 | twin random-day +3.46% p=0.72 | target 9 stop 36
+crypto-trend-50d-steady                  n=   55 win=40% net=+4.69% H1=+4.05% H2=+5.51% days=54 | twin same-day +1.38% p=0.03 | twin random-day +3.00% p=0.33 | target 12 stop 29
+crypto-trend-100d-steady                 n=   48 win=42% net=-0.88% H1=-4.69% H2=+4.02% days=47 | twin same-day +0.55% p=0.78 | twin random-day +2.84% p=0.72 | target 9 stop 27
+stock-momentum-m12-steady                n=  232 win=41% net=+2.22% H1=+1.36% H2=+3.12% days=77 | twin same-day +1.94% p=0.38 | twin random-day +4.52% p=0.97 | target 35 stop 115
+stock-momentum-m6-steady                 n=  280 win=40% net=+1.76% H1=+1.29% H2=+2.20% days=76 | twin same-day +1.87% p=0.57 | twin random-day +3.63% p=0.93 | target 38 stop 140
+stock-momentum-high52-steady             n=  350 win=39% net=+0.84% H1=+1.12% H2=+0.59% days=72 | twin same-day +1.74% p=0.88 | twin random-day +2.45% p=0.95 | target 48 stop 198
+stock-momentum-m12trend-steady           n=  232 win=41% net=+2.03% H1=+1.50% H2=+2.59% days=76 | twin same-day +1.94% p=0.50 | twin random-day +4.72% p=0.95 | target 36 stop 115
+etf-trend-50d-patient                    n=  214 win=43% net=+0.51% H1=-0.01% H2=+1.20% days=151 | twin same-day +0.50% p=0.40 | twin random-day +1.59% p=0.88 | target 7 stop 109
+etf-trend-100d-patient                   n=  183 win=44% net=+1.50% H1=+0.70% H2=+2.52% days=161 | twin same-day +1.88% p=0.70 | twin random-day +1.75% p=0.55 | target 4 stop 84
+etf-trend-200d-patient                   n=  139 win=46% net=+1.64% H1=-0.01% H2=+4.09% days=174 | twin same-day +2.15% p=0.65 | twin random-day +1.24% p=0.28 | target 0 stop 57
+etf-trend-ensemble-patient               n=  178 win=43% net=+1.74% H1=+0.94% H2=+2.71% days=161 | twin same-day +1.25% p=0.23 | twin random-day +1.45% p=0.40 | target 3 stop 83
+etf-trend-10m-patient                    n=  185 win=43% net=+1.65% H1=+0.97% H2=+2.42% days=151 | twin same-day +1.51% p=0.35 | twin random-day +2.06% p=0.65 | target 10 stop 93
+crypto-trend-high20-patient              n=   46 win=43% net=+8.12% H1=+9.34% H2=+6.55% days=88 | twin same-day +8.15% p=0.53 | twin random-day +3.42% p=0.30 | target 5 stop 19
+crypto-trend-high50-patient              n=   39 win=41% net=+8.08% H1=+18.53% H2=-2.92% days=80 | twin same-day +8.01% p=0.50 | twin random-day +4.46% p=0.28 | target 6 stop 19
+crypto-trend-high100-patient             n=   21 win=52% net=+17.97% H1=+38.44% H2=-4.54% days=105 | twin same-day +13.52% p=0.13 | twin random-day +5.91% p=0.13 | target 2 stop 8
+crypto-trend-high200-patient             n=   20 win=45% net=+11.79% H1=+40.89% H2=-17.31% days=101 | twin same-day +8.71% p=0.20 | twin random-day +4.54% p=0.23 | target 1 stop 7
+crypto-trend-20d-patient                 n=   50 win=38% net=-0.03% H1=+3.58% H2=-3.37% days=88 | twin same-day +0.92% p=0.55 | twin random-day +2.77% p=0.75 | target 1 stop 21
+crypto-trend-50d-patient                 n=   39 win=41% net=+7.52% H1=+14.03% H2=+1.34% days=92 | twin same-day +3.20% p=0.05 | twin random-day +3.05% p=0.30 | target 5 stop 16
+crypto-trend-100d-patient                n=   35 win=34% net=+2.97% H1=+2.09% H2=+4.01% days=86 | twin same-day +0.93% p=0.25 | twin random-day +2.93% p=0.53 | target 5 stop 15
+stock-momentum-m12-patient               n=  161 win=50% net=+6.46% H1=+3.16% H2=+10.44% days=143 | twin same-day +3.24% p=0.00 | twin random-day +10.53% p=0.95 | target 6 stop 58
+stock-momentum-m6-patient                n=  209 win=53% net=+6.03% H1=+4.52% H2=+7.59% days=142 | twin same-day +3.71% p=0.07 | twin random-day +7.92% p=0.82 | target 9 stop 69
+stock-momentum-high52-patient            n=  294 win=43% net=+2.61% H1=+3.92% H2=+1.26% days=125 | twin same-day +3.67% p=0.78 | twin random-day +5.07% p=0.97 | target 17 stop 141
+stock-momentum-m12trend-patient          n=  165 win=47% net=+5.59% H1=+3.36% H2=+8.25% days=140 | twin same-day +3.66% p=0.13 | twin random-day +9.98% p=0.97 | target 7 stop 60
+stock-momentum-m12-macro-steady          n=  232 win=41% net=+2.45% H1=+0.41% H2=+4.87% days=74 | twin same-day +1.36% p=0.15 | twin random-day +4.44% p=0.97 | target 37 stop 113
+stock-momentum-m6-macro-steady           n=  269 win=40% net=+1.84% H1=+0.01% H2=+3.71% days=74 | twin same-day +1.49% p=0.42 | twin random-day +3.88% p=0.95 | target 40 stop 136
+stock-momentum-high52-macro-steady       n=  346 win=39% net=+0.65% H1=+0.66% H2=+0.63% days=72 | twin same-day +1.47% p=0.88 | twin random-day +2.50% p=1.00 | target 47 stop 195
+stock-momentum-m12trend-macro-steady     n=  231 win=41% net=+2.51% H1=+0.82% H2=+4.47% days=73 | twin same-day +1.51% p=0.17 | twin random-day +4.74% p=0.95 | target 38 stop 113
+fast-reversal-mon                        n= 2238 win=50% net=-0.08% H1=-0.08% H2=-0.08% days=5 | twin same-day -0.08% p=0.50 | twin random-day -0.11% p=0.40 | target 105 stop 122
+fast-reversal-tue                        n= 2483 win=50% net=-0.01% H1=-0.10% H2=+0.09% days=6 | twin same-day -0.12% p=0.10 | twin random-day -0.10% p=0.13 | target 117 stop 128
+fast-reversal-wed                        n= 2451 win=51% net=+0.16% H1=-0.06% H2=+0.38% days=6 | twin same-day -0.15% p=0.00 | twin random-day -0.09% p=0.00 | target 133 stop 107
+fast-reversal-thu                        n= 2424 win=49% net=+0.04% H1=-0.02% H2=+0.09% days=6 | twin same-day -0.12% p=0.00 | twin random-day -0.09% p=0.07 | target 138 stop 91
+fast-reversal-fri                        n= 2410 win=50% net=+0.04% H1=+0.07% H2=+0.01% days=4 | twin same-day -0.06% p=0.15 | twin random-day -0.09% p=0.05 | target 120 stop 92
+fast-dip-stock                           n= 3084 win=50% net=-0.01% H1=-0.13% H2=+0.09% days=5 | twin same-day -0.12% p=0.13 | twin random-day -0.10% p=0.07 | target 182 stop 174
+fast-dip-stock-macro                     n= 1952 win=51% net=+0.17% H1=+0.09% H2=+0.22% days=5 | twin same-day -0.16% p=0.00 | twin random-day -0.10% p=0.00 | target 129 stop 88
+fast-dip-etf                             n=  835 win=48% net=-0.20% H1=-0.40% H2=-0.07% days=5 | twin same-day -0.23% p=0.30 | twin random-day -0.16% p=0.70 | target 59 stop 56
+fast-dip-etf-macro                       n=  508 win=49% net=-0.02% H1=-0.10% H2=+0.02% days=5 | twin same-day -0.22% p=0.00 | twin random-day -0.16% p=0.23 | target 38 stop 21
+--- families
+etf-trend                                n= 2118 win=41% net=+1.15% H1=+0.25% H2=+2.27% days=124 | twin same-day +1.07% p=0.35 | twin random-day +0.96% p=0.23 | target 211 stop 1110
+crypto-trend                             n=  612 win=41% net=+5.06% H1=+8.71% H2=+0.84% days=67 | twin same-day +4.19% p=0.03 | twin random-day +3.21% p=0.07 | target 104 stop 286
+stock-momentum                           n= 3001 win=42% net=+2.54% H1=+1.71% H2=+3.42% days=91 | twin same-day +2.19% p=0.10 | twin random-day +4.82% p=1.00 | target 358 stop 1453
+fast-reversal                            n=12006 win=50% net=+0.03% H1=-0.04% H2=+0.10% days=5 | twin same-day -0.11% p=0.00 | twin random-day -0.09% p=0.00 | target 613 stop 540
+fast-dip                                 n= 6379 win=50% net=+0.02% H1=-0.09% H2=+0.10% days=5 | twin same-day -0.16% p=0.00 | twin random-day -0.11% p=0.00 | target 408 stop 339
+
+real	0m17.561s
+user	0m18.018s
+sys	0m0.259s
