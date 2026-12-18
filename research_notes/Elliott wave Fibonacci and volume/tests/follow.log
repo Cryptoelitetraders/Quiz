@@ -1,0 +1,63 @@
+== L1: heavy signal week, stability
+  signal week vol >= 1.25x 10w avg             n=  89 win=92% net=+8.19% H1=+7.28% H2=+8.93% | rest n= 302 net=+3.67% H1=+3.09% H2=+4.31% | p=0.000
+  signal week vol >= 1.5x 10w avg              n=  53 win=89% net=+8.60% H1=+6.63% H2=+9.79% | rest n= 338 net=+4.09% H1=+3.63% H2=+4.59% | p=0.004
+  signal week vol >= 1.75x 10w avg             n=  37 win=95% net=+9.20% H1=+8.68% H2=+9.56% | rest n= 354 net=+4.23% H1=+3.55% H2=+4.95% | p=0.005
+  signal week vol >= 2.0x 10w avg              n=  23 win=96% net=+9.44% H1=+6.16% H2=+11.97% | rest n= 368 net=+4.40% H1=+3.82% H2=+5.01% | p=0.018
+  signal week vol >= 1.5x 26w avg              n=  59 win=90% net=+9.22% H1=+7.61% H2=+10.11% | rest n= 332 net=+3.90% H1=+3.50% H2=+4.35% | p=0.001
+  heavy week within last 2 (1.5x)              n=  97 win=90% net=+7.94% H1=+6.43% H2=+9.15% | rest n= 294 net=+3.63% H1=+3.24% H2=+4.06% | p=0.001
+
+== L1 when the market monthly trend is up: n=219 win=72% net=+2.63% H1=+2.92% H2=+2.48%
+  signal week vol >= 1.5x                      n=  28 win=82% net=+2.63% H1=+5.62% H2=+0.97% | rest n= 191 net=+2.63% H1=+2.51% H2=+2.70% | p=0.515
+
+== L1 when the market monthly trend is down: n=172 win=83% net=+7.33% H1=+4.58% H2=+13.86%
+  signal week vol >= 1.5x                      n=  25 win=96% net=+15.28% H1=+7.65% H2=+20.36% | rest n= 147 net=+5.98% H1=+4.31% H2=+11.16% | p=0.000
+
+== L1 shares only: n=329 win=78% net=+4.78% H1=+4.35% H2=+5.21%
+  signal week vol >= 1.5x                      n=  45 win=87% net=+7.32% H1=+6.77% H2=+7.72% | rest n= 284 net=+4.38% H1=+4.04% H2=+4.74% | p=0.069
+
+== L1 funds only: n=62 win=74% net=+4.28% H1=+1.80% H2=+6.92%
+  signal week vol >= 1.5x                      n=   8 win=100% net=+15.77% H1=+3.94% H2=+17.46% | rest n=  54 net=+2.58% H1=+1.73% H2=+3.71% | p=0.000
+
+== L4: stability
+  quiet: 26w vol <= prior 52w                  n= 176 win=39% net=+7.09% H1=+4.77% H2=+11.57% | rest n= 355 net=+2.21% H1=+3.10% H2=+1.55% | p=0.064
+  quiet: 13w vol <= prior 52w                  n= 203 win=36% net=+3.05% H1=+4.01% H2=+1.68% | rest n= 328 net=+4.31% H1=+3.67% H2=+4.83% | p=0.627
+  quiet: 39w vol <= prior 52w                  n= 178 win=43% net=+4.28% H1=+5.61% H2=+0.57% | rest n= 352 net=+3.62% H1=+2.10% H2=+4.58% | p=0.398
+  up-leg 1 or 2, weekly K=2                    n= 249 win=40% net=+4.89% H1=+4.30% H2=+5.62% | rest n= 282 net=+2.89% H1=+3.30% H2=+2.55% | p=0.251
+  up-leg 1 or 2, weekly K=3                    n= 461 win=39% net=+4.27% H1=+3.92% H2=+4.62% | rest n=  52 net=+2.54% H1=+4.51% H2=+0.07% | p=0.218
+  monthly up and up-leg 1 or 2                 n= 230 win=41% net=+5.20% H1=+4.54% H2=+6.14% | rest n= 301 net=+2.77% H1=+3.09% H2=+2.53% | p=0.203
+
+== momentum: wave position stability
+
+== stock-momentum-m12-patient: n=161 win=50% net=+6.46% H1=+3.16% H2=+10.44%
+  up-leg <= 1, weekly K=2                      n=  34 win=74% net=+19.55% H1=+16.01% H2=+26.04% | rest n= 126 net=+3.24% H1=-1.12% H2=+8.04% | p=0.004
+  up-leg <= 2, weekly K=2                      n=  90 win=53% net=+9.78% H1=+6.45% H2=+14.34% | rest n=  70 net=+2.75% H1=-1.59% H2=+7.35% | p=0.067
+  up-leg <= 3, weekly K=2                      n= 135 win=50% net=+6.79% H1=+2.33% H2=+12.05% | rest n=  25 net=+6.24% H1=+7.20% H2=+4.80% | p=0.377
+  up-leg <= 1, weekly K=3                      n= 101 win=54% net=+10.08% H1=+5.97% H2=+16.90% | rest n=  41 net=-3.31% H1=-4.44% H2=-1.86% | p=0.025
+  up-leg <= 2, weekly K=3                      n= 137 win=50% net=+6.49% H1=+3.33% H2=+11.33% | rest n=   5 net=-1.32% H1=-1.03% H2=-1.76% | p=0.510
+  up-leg <= 3, weekly K=3                      n= 142 win=49% net=+6.21% H1=+3.18% H2=+10.87% | rest n=   0 net=n/a H1=n/a H2=n/a | p=0.641
+
+== stock-momentum-m6-patient: n=209 win=53% net=+6.03% H1=+4.52% H2=+7.59%
+  up-leg <= 1, weekly K=2                      n=  56 win=61% net=+11.82% H1=+12.17% H2=+11.27% | rest n= 152 net=+3.85% H1=+0.91% H2=+6.50% | p=0.045
+  up-leg <= 2, weekly K=2                      n= 115 win=57% net=+7.93% H1=+8.07% H2=+7.74% | rest n=  93 net=+3.61% H1=-1.57% H2=+7.35% | p=0.128
+  up-leg <= 3, weekly K=2                      n= 170 win=52% net=+6.23% H1=+4.38% H2=+8.30% | rest n=  38 net=+4.97% H1=+5.30% H2=+4.73% | p=0.419
+  up-leg <= 1, weekly K=3                      n= 126 win=58% net=+11.44% H1=+10.20% H2=+12.99% | rest n=  67 net=-3.16% H1=-6.68% H2=+0.26% | p=0.000
+  up-leg <= 2, weekly K=3                      n= 183 win=52% net=+6.24% H1=+4.75% H2=+7.98% | rest n=  10 net=+8.83% H1=+5.71% H2=+10.92% | p=0.423
+  up-leg <= 3, weekly K=3                      n= 192 win=53% net=+6.37% H1=+4.79% H2=+8.20% | rest n=   1 net=+5.88% H1=n/a H2=+5.88% | p=0.274
+
+== ETF trend: top-down stability
+
+== etf-trend-100d-steady: n=243 win=42% net=+1.61% H1=+0.75% H2=+2.69%
+  monthly or weekly up                         n= 109 win=45% net=+2.96% H1=+2.78% H2=+3.06% | rest n= 134 net=+0.51% H1=-0.11% H2=+2.04% | p=0.045
+  monthly high or heavy volume day             n=  67 win=51% net=+3.60% H1=+4.11% H2=+3.33% | rest n= 176 net=+0.85% H1=+0.05% H2=+2.25% | p=0.042
+
+== etf-trend-ensemble-steady: n=235 win=43% net=+1.55% H1=+0.86% H2=+2.36%
+  monthly or weekly up                         n= 104 win=47% net=+2.77% H1=+2.75% H2=+2.78% | rest n= 131 net=+0.58% H1=+0.17% H2=+1.58% | p=0.068
+  monthly high or heavy volume day             n=  71 win=51% net=+2.97% H1=+2.57% H2=+3.25% | rest n= 164 net=+0.93% H1=+0.35% H2=+1.79% | p=0.102
+
+== Share dips: own trend not up, stability
+  monthly and weekly not both up               n= 218 win=60% net=+0.73% H1=+0.58% H2=+0.83% | rest n=1733 net=+0.10% H1=+0.03% H2=+0.14% | p=0.011
+
+== Share dips without economy check: n=3084 win=50% net=-0.01% H1=-0.13% H2=+0.10%
+  monthly and weekly not both up               n= 324 win=55% net=+0.22% H1=+0.07% H2=+0.35% | rest n=2759 net=-0.03% H1=-0.16% H2=+0.07% | p=0.143
+  heavy volume day                             n= 608 win=50% net=+0.17% H1=+0.21% H2=+0.14% | rest n=2476 net=-0.05% H1=-0.23% H2=+0.09% | p=0.113
+  monthly and weekly not both up               n=  47 win=60% net=+0.09% H1=+0.26% H2=+0.01% | rest n= 906 net=+0.25% H1=+0.08% H2=+0.40% | p=0.603

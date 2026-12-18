@@ -1,0 +1,137 @@
+truncation check, mismatches: 0
+confirmed swings per listing: daily K=3 mean 84, weekly K=2 mean 30
+listings with volume on >95% of bars: 127 of 127
+
+== L1 weekly oversold turn-up: n=391 win=77% net=+4.70% H1=+3.94% H2=+5.47%
+  quiet half-year (26w vol <= prior 52w)       n= 115 win=78% net=+5.23% H1=+5.37% H2=+4.98% | rest n= 276 net=+4.48% H1=+3.13% H2=+5.62% | p=0.304
+  drying up (4w vol < prior 4w)                n= 138 win=70% net=+4.01% H1=+3.22% H2=+5.04% | rest n= 253 net=+5.08% H1=+4.41% H2=+5.67% | p=0.800
+  climax week seen (2x 10w avg, last 8w)       n=  90 win=76% net=+5.08% H1=+3.52% H2=+6.51% | rest n= 301 net=+4.59% H1=+4.06% H2=+5.14% | p=0.365
+  signal week heavy (1.5x 10w avg)             n=  53 win=89% net=+8.60% H1=+6.63% H2=+9.79% | rest n= 338 net=+4.09% H1=+3.63% H2=+4.59% | p=0.003
+  1 down-leg since 52w high (A only)           n= 297 win=76% net=+4.80% H1=+3.44% H2=+6.06% | rest n=  94 net=+4.40% H1=+5.27% H2=+3.22% | p=0.401
+  2 down-legs since 52w high (A-B-C)           n=  87 win=82% net=+4.72% H1=+5.21% H2=+4.07% | rest n= 304 net=+4.69% H1=+3.51% H2=+5.81% | p=0.502
+  3 down-legs since 52w high (five down)       n=   7 win=57% net=+0.34% H1=+6.02% H2=-7.24% | rest n= 384 net=+4.78% H1=+3.90% H2=+5.67% | p=0.841
+  A-B-C with C = 0.618-1.618 x A               n=  63 win=84% net=+5.36% H1=+5.18% H2=+5.65% | rest n=  24 net=+3.06% H1=+5.32% H2=+1.15% | p=0.303
+  monthly trend up                             n=  73 win=75% net=+5.78% H1=+4.46% H2=+6.60% | rest n= 318 net=+4.45% H1=+3.85% H2=+5.13% | p=0.186
+  monthly trend down                           n= 318 win=77% net=+4.45% H1=+3.85% H2=+5.13% | rest n=  73 net=+5.78% H1=+4.46% H2=+6.60% | p=0.820
+  monthly close at 12-month high               n=   1 (too few)
+  weekly trend up                              n=  21 win=81% net=+7.14% H1=+6.61% H2=+8.01% | rest n= 370 net=+4.56% H1=+3.75% H2=+5.37% | p=0.162
+  monthly and weekly both up                   n=  16 win=81% net=+8.23% H1=+8.45% H2=+8.01% | rest n= 375 net=+4.55% H1=+3.75% H2=+5.37% | p=0.104
+  market (SPY) monthly trend up                n= 219 win=72% net=+2.63% H1=+2.92% H2=+2.48% | rest n= 172 net=+7.33% H1=+4.58% H2=+13.86% | p=1.000
+
+== L4 weekly new-high trend: n=531 win=38% net=+3.82% H1=+3.82% H2=+3.83%
+  breakout week vol >= 1.5x 10w avg            n= 123 win=40% net=+5.57% H1=+8.36% H2=+3.53% | rest n= 408 net=+3.30% H1=+2.73% H2=+3.94% | p=0.230
+  breakout week vol >= 2.0x 10w avg            n=  36 win=36% net=+4.50% H1=+1.73% H2=+6.07% | rest n= 495 net=+3.78% H1=+3.93% H2=+3.61% | p=0.338
+  up-leg 1 or 2 (possible wave 1 or 3)         n= 249 win=40% net=+4.89% H1=+4.30% H2=+5.62% | rest n= 282 net=+2.89% H1=+3.30% H2=+2.55% | p=0.253
+  up-leg 3 (possible wave 5)                   n= 165 win=35% net=+3.49% H1=+2.76% H2=+4.17% | rest n= 366 net=+3.97% H1=+4.27% H2=+3.66% | p=0.563
+  up-leg 4 or later                            n= 117 win=41% net=+2.04% H1=+4.18% H2=+0.49% | rest n= 414 net=+4.33% H1=+3.74% H2=+4.99% | p=0.735
+  quiet half-year (26w vol <= prior 52w)       n= 176 win=39% net=+7.09% H1=+4.77% H2=+11.57% | rest n= 355 net=+2.21% H1=+3.10% H2=+1.55% | p=0.057
+  monthly trend up                             n= 488 win=39% net=+4.20% H1=+4.21% H2=+4.19% | rest n=  43 net=-0.43% H1=-2.66% H2=+0.77% | p=0.160
+  monthly trend down                           n=  43 win=30% net=-0.43% H1=-2.66% H2=+0.77% | rest n= 488 net=+4.20% H1=+4.21% H2=+4.19% | p=0.843
+  monthly close at 12-month high               n= 124 win=40% net=+4.33% H1=-0.84% H2=+10.60% | rest n= 407 net=+3.67% H1=+5.42% H2=+2.01% | p=0.382
+  weekly trend up                              n= 474 win=39% net=+4.19% H1=+4.11% H2=+4.27% | rest n=  57 net=+0.78% H1=+0.21% H2=+1.09% | p=0.237
+  monthly and weekly both up                   n= 444 win=39% net=+4.43% H1=+4.43% H2=+4.43% | rest n=  87 net=+0.75% H1=-0.49% H2=+1.50% | p=0.161
+  market (SPY) monthly trend up                n= 441 win=38% net=+3.65% H1=+3.43% H2=+3.85% | rest n=  90 net=+4.69% H1=+5.30% H2=+3.68% | p=0.667
+
+== S5 deep oversold shares (quick-trade-deep-dip): n=953 win=61% net=+0.24% H1=+0.09% H2=+0.37%
+  heavy volume day (top 5 of 50)               n= 291 win=60% net=+0.25% H1=-0.04% H2=+0.50% | rest n= 662 net=+0.24% H1=+0.15% H2=+0.32% | p=0.480
+  very heavy (top 2 of 50)                     n= 137 win=56% net=+0.18% H1=-0.66% H2=+0.91% | rest n= 816 net=+0.26% H1=+0.22% H2=+0.29% | p=0.613
+  pullback depth <38.2%                        n= 393 win=63% net=+0.21% H1=+0.12% H2=+0.29% | rest n= 560 net=+0.27% H1=+0.07% H2=+0.43% | p=0.605
+  pullback depth 38.2-61.8%                    n= 281 win=59% net=+0.11% H1=-0.06% H2=+0.26% | rest n= 672 net=+0.30% H1=+0.16% H2=+0.42% | p=0.723
+  pullback depth 61.8-100%                     n= 202 win=57% net=+0.18% H1=-0.16% H2=+0.44% | rest n= 751 net=+0.26% H1=+0.15% H2=+0.36% | p=0.602
+  pullback depth >100%                         n=  77 win=66% net=+1.08% H1=+1.29% H2=+0.95% | rest n= 876 net=+0.17% H1=+0.00% H2=+0.32% | p=0.029
+  depth 38.2-61.8% with K=2                    n= 253 win=60% net=-0.21% H1=-0.26% H2=-0.16% | rest n= 700 net=+0.41% H1=+0.22% H2=+0.57% | p=0.972
+  depth 38.2-61.8% with K=4                    n= 277 win=61% net=+0.52% H1=+0.36% H2=+0.64% | rest n= 676 net=+0.13% H1=-0.01% H2=+0.26% | p=0.099
+  monthly trend up                             n= 946 win=61% net=+0.24% H1=+0.10% H2=+0.36% | rest n=   7 net=+0.31% H1=-2.40% H2=+1.40% | p=0.518
+  monthly trend down                           n=   7 win=57% net=+0.31% H1=-2.40% H2=+1.40% | rest n= 946 net=+0.24% H1=+0.10% H2=+0.36% | p=0.505
+  monthly close at 12-month high               n= 513 win=62% net=+0.28% H1=+0.06% H2=+0.45% | rest n= 440 net=+0.20% H1=+0.12% H2=+0.27% | p=0.385
+  weekly trend up                              n= 910 win=61% net=+0.25% H1=+0.08% H2=+0.40% | rest n=  43 net=+0.04% H1=+0.30% H2=-0.09% | p=0.356
+  monthly and weekly both up                   n= 906 win=61% net=+0.25% H1=+0.08% H2=+0.40% | rest n=  47 net=+0.09% H1=+0.26% H2=+0.01% | p=0.395
+  market (SPY) monthly trend up                n= 864 win=61% net=+0.23% H1=+0.02% H2=+0.40% | rest n=  89 net=+0.39% H1=+0.59% H2=+0.03% | p=0.629
+
+== S1 index RSI(2)<5 (too few to judge): n=63 win=65% net=+0.49% H1=+0.13% H2=+0.67%
+  heavy volume day (top 5 of 50)               n=  25 win=68% net=+0.36% H1=-0.04% H2=+0.46% | rest n=  38 net=+0.57% H1=+0.18% H2=+0.86% | p=0.667
+
+== Share dips, economy check (live code): n=1952 win=51% net=+0.17% H1=+0.09% H2=+0.22%
+  heavy volume day (top 5 of 50)               n= 371 win=48% net=+0.03% H1=+0.16% H2=-0.08% | rest n=1581 net=+0.20% H1=+0.07% H2=+0.28% | p=0.749
+  very heavy (top 2 of 50)                     n= 173 win=49% net=+0.23% H1=+0.63% H2=-0.08% | rest n=1779 net=+0.16% H1=+0.04% H2=+0.25% | p=0.413
+  pullback depth <38.2%                        n=1087 win=53% net=+0.25% H1=+0.21% H2=+0.28% | rest n= 865 net=+0.07% H1=-0.06% H2=+0.15% | p=0.163
+  pullback depth 38.2-61.8%                    n= 535 win=48% net=-0.04% H1=-0.04% H2=-0.04% | rest n=1417 net=+0.25% H1=+0.14% H2=+0.32% | p=0.913
+  pullback depth 61.8-100%                     n= 252 win=54% net=+0.39% H1=-0.13% H2=+0.73% | rest n=1700 net=+0.13% H1=+0.13% H2=+0.14% | p=0.176
+  pullback depth >100%                         n=  78 win=46% net=-0.24% H1=+0.04% H2=-0.34% | rest n=1874 net=+0.18% H1=+0.09% H2=+0.25% | p=0.807
+  depth 38.2-61.8% with K=2                    n= 526 win=48% net=-0.07% H1=-0.21% H2=+0.03% | rest n=1426 net=+0.25% H1=+0.21% H2=+0.29% | p=0.929
+  depth 38.2-61.8% with K=4                    n= 446 win=47% net=-0.08% H1=-0.20% H2=-0.01% | rest n=1506 net=+0.24% H1=+0.17% H2=+0.29% | p=0.929
+  monthly trend up                             n=1876 win=51% net=+0.13% H1=+0.07% H2=+0.18% | rest n=  75 net=+1.00% H1=+0.78% H2=+1.13% | p=0.963
+  monthly trend down                           n=  75 win=64% net=+1.00% H1=+0.78% H2=+1.13% | rest n=1876 net=+0.13% H1=+0.07% H2=+0.18% | p=0.028
+  monthly close at 12-month high               n= 870 win=49% net=+0.06% H1=+0.29% H2=-0.09% | rest n=1080 net=+0.25% H1=-0.05% H2=+0.48% | p=0.856
+  weekly trend up                              n=1766 win=50% net=+0.11% H1=+0.06% H2=+0.14% | rest n= 186 net=+0.74% H1=+0.41% H2=+0.96% | p=0.978
+  monthly and weekly both up                   n=1733 win=50% net=+0.10% H1=+0.03% H2=+0.14% | rest n= 218 net=+0.73% H1=+0.58% H2=+0.83% | p=0.987
+  market (SPY) monthly trend up                n=1806 win=51% net=+0.18% H1=+0.11% H2=+0.23% | rest n= 146 net=-0.02% H1=-0.07% H2=+0.01% | p=0.276
+
+== stock-momentum-m12-patient: n=161 win=50% net=+6.46% H1=+3.16% H2=+10.44%
+  quiet winners (volume ratio <= day median)   n=  94 win=50% net=+5.72% H1=+3.08% H2=+8.85% | rest n=  67 net=+7.50% H1=+3.28% H2=+12.72% | p=0.633
+  volume falling (126d avg < prior 252d)       n=  28 win=57% net=+10.00% H1=+8.07% H2=+21.58% | rest n= 133 net=+5.72% H1=+1.32% H2=+9.79% | p=0.233
+  monthly trend up                             n= 157 win=49% net=+6.16% H1=+2.81% H2=+10.11% | rest n=   4 net=+18.26% H1=+13.04% H2=+33.92% | p=0.820
+  monthly close at 12-month high               n=  89 win=48% net=+4.93% H1=+1.53% H2=+9.29% | rest n=  72 net=+8.36% H1=+5.31% H2=+11.77% | p=0.758
+  up-leg 1 or 2 on weekly swings               n=  90 win=53% net=+9.78% H1=+6.45% H2=+14.34% | rest n=  70 net=+2.75% H1=-1.59% H2=+7.35% | p=0.052
+
+== stock-momentum-m6-patient: n=209 win=53% net=+6.03% H1=+4.52% H2=+7.59%
+  quiet winners (volume ratio <= day median)   n= 116 win=57% net=+7.25% H1=+4.85% H2=+9.57% | rest n=  93 net=+4.51% H1=+4.14% H2=+4.93% | p=0.240
+  volume falling (126d avg < prior 252d)       n=  47 win=62% net=+9.05% H1=+9.94% H2=+5.75% | rest n= 162 net=+5.16% H1=+1.62% H2=+7.78% | p=0.210
+  monthly trend up                             n= 200 win=52% net=+5.77% H1=+4.31% H2=+7.30% | rest n=   9 net=+11.81% H1=+9.99% H2=+13.27% | p=0.772
+  monthly close at 12-month high               n= 109 win=52% net=+4.31% H1=+1.03% H2=+8.34% | rest n= 100 net=+7.91% H1=+9.08% H2=+6.90% | p=0.825
+  up-leg 1 or 2 on weekly swings               n= 115 win=57% net=+7.93% H1=+8.07% H2=+7.74% | rest n=  93 net=+3.61% H1=-1.57% H2=+7.35% | p=0.141
+
+== stock-momentum-m12trend-patient: n=165 win=47% net=+5.59% H1=+3.36% H2=+8.25%
+  quiet winners (volume ratio <= day median)   n=  95 win=47% net=+4.63% H1=+2.87% H2=+6.67% | rest n=  70 net=+6.88% H1=+4.01% H2=+10.49% | p=0.683
+  volume falling (126d avg < prior 252d)       n=  29 win=59% net=+9.37% H1=+9.66% H2=+7.55% | rest n= 136 net=+4.78% H1=+0.94% H2=+8.29% | p=0.217
+  monthly trend up                             n= 163 win=47% net=+5.19% H1=+2.93% H2=+7.91% | rest n=   2 net=+37.89% H1=+41.85% H2=+33.92% | p=0.933
+  monthly close at 12-month high               n=  96 win=44% net=+3.33% H1=+0.40% H2=+6.80% | rest n=  69 net=+8.72% H1=+7.41% H2=+10.32% | p=0.879
+  up-leg 1 or 2 on weekly swings               n=  92 win=50% net=+9.02% H1=+6.46% H2=+12.51% | rest n=  72 net=+1.72% H1=-1.07% H2=+4.68% | p=0.043
+
+== etf-trend-100d-steady: n=243 win=42% net=+1.61% H1=+0.75% H2=+2.69%
+  heavy volume day (top 5 of 50)               n=  39 win=46% net=+3.48% H1=+3.65% H2=+3.34% | rest n= 204 net=+1.25% H1=+0.33% H2=+2.52% | p=0.131
+  monthly trend up                             n= 102 win=45% net=+3.02% H1=+2.51% H2=+3.30% | rest n= 141 net=+0.59% H1=+0.10% H2=+1.73% | p=0.040
+  monthly trend down                           n= 141 win=40% net=+0.59% H1=+0.10% H2=+1.73% | rest n= 102 net=+3.02% H1=+2.51% H2=+3.30% | p=0.943
+  monthly close at 12-month high               n=  37 win=62% net=+5.70% H1=+5.27% H2=+5.80% | rest n= 206 net=+0.87% H1=+0.50% H2=+1.49% | p=0.006
+  weekly trend up                              n=  79 win=47% net=+2.98% H1=+3.62% H2=+2.61% | rest n= 164 net=+0.95% H1=-0.04% H2=+2.76% | p=0.099
+  monthly and weekly both up                   n=  72 win=47% net=+3.08% H1=+3.37% H2=+2.92% | rest n= 171 net=+0.99% H1=+0.15% H2=+2.51% | p=0.089
+  market (SPY) monthly trend up                n= 151 win=36% net=+0.50% H1=+0.10% H2=+0.82% | rest n=  92 net=+3.43% H1=+1.37% H2=+9.60% | p=0.978
+
+== etf-trend-ensemble-steady: n=235 win=43% net=+1.55% H1=+0.86% H2=+2.36%
+  heavy volume day (top 5 of 50)               n=  43 win=49% net=+3.30% H1=+2.21% H2=+4.44% | rest n= 192 net=+1.16% H1=+0.58% H2=+1.86% | p=0.119
+  monthly trend up                             n= 103 win=47% net=+2.60% H1=+2.75% H2=+2.52% | rest n= 132 net=+0.73% H1=+0.17% H2=+2.07% | p=0.100
+  monthly trend down                           n= 132 win=39% net=+0.73% H1=+0.17% H2=+2.07% | rest n= 103 net=+2.60% H1=+2.75% H2=+2.52% | p=0.902
+  monthly close at 12-month high               n=  36 win=58% net=+3.97% H1=+3.78% H2=+4.02% | rest n= 199 net=+1.11% H1=+0.66% H2=+1.78% | p=0.072
+  weekly trend up                              n=  73 win=52% net=+4.09% H1=+5.43% H2=+3.38% | rest n= 162 net=+0.41% H1=-0.26% H2=+1.54% | p=0.009
+  monthly and weekly both up                   n=  72 win=51% net=+3.85% H1=+5.43% H2=+3.01% | rest n= 163 net=+0.53% H1=-0.26% H2=+1.85% | p=0.017
+  market (SPY) monthly trend up                n= 156 win=38% net=+0.84% H1=+0.68% H2=+0.96% | rest n=  79 net=+2.95% H1=+1.06% H2=+8.93% | p=0.915
+
+== crypto-trend-high20-steady (descriptive only): n=65 win=43% net=+6.30% H1=+4.71% H2=+8.52%
+  Coinbase 7-day volume >= 1.25x prior 4 weeks n=  20 win=50% net=+10.18% H1=+12.83% H2=+2.23% | rest n=  45 net=+4.57% H1=-0.58% H2=+9.96% | p=0.276
+  monthly trend up                             n=  31 win=52% net=+11.12% H1=+17.50% H2=+2.29% | rest n=  32 net=+3.72% H1=-4.51% H2=+14.32% | p=0.145
+  weekly trend up                              n=  21 win=38% net=+6.78% H1=+19.68% H2=-14.17% | rest n=  43 net=+6.91% H1=-1.93% H2=+18.08% | p=0.472
+
+== crypto-trend-high50-steady (descriptive only): n=59 win=44% net=+5.67% H1=+7.52% H2=+3.62%
+  Coinbase 7-day volume >= 1.25x prior 4 weeks n=  27 win=37% net=+1.77% H1=+7.90% H2=-5.89% | rest n=  32 net=+8.96% H1=+7.16% H2=+10.76% | p=0.815
+  monthly trend up                             n=  27 win=48% net=+10.31% H1=+22.51% H2=-2.84% | rest n=  31 net=+2.60% H1=-3.62% H2=+9.23% | p=0.129
+  weekly trend up                              n=  24 win=42% net=+5.82% H1=+21.15% H2=-15.64% | rest n=  35 net=+5.56% H1=-3.71% H2=+14.32% | p=0.484
+
+== crypto-trend-50d-steady (descriptive only): n=55 win=40% net=+4.69% H1=+4.05% H2=+5.51%
+  Coinbase 7-day volume >= 1.25x prior 4 weeks n=  10 win=70% net=+21.91% H1=+16.54% H2=+34.43% | rest n=  45 net=+0.86% H1=+0.41% H2=+1.38% | p=0.052
+  monthly trend up                             n=  24 win=42% net=+6.36% H1=+15.41% H2=-4.32% | rest n=  30 net=+4.36% H1=-2.88% H2=+13.84% | p=0.381
+  weekly trend up                              n=  17 win=18% net=-2.14% H1=+12.68% H2=-18.81% | rest n=  38 net=+7.74% H1=+0.52% H2=+17.68% | p=0.833
+
+== Wave 3 breakout bot (new) against its no-count twin
+  no-count twin, K=3                   n=1008 win=53% net=+1.22% H1=+1.79% H2=+0.67% days=60 {'target': 559, 'stop': 295, 'time': 127, 'open': 27}
+  wave 3 breakout, K=3                 n= 360 win=49% net=+2.18% H1=+3.17% H2=+1.30% days=87 {'target': 132, 'stop': 156, 'time': 54, 'open': 18}
+  wave 3 + heavy volume, K=3           n= 152 win=49% net=+1.91% H1=+4.93% H2=-0.22% days=84 {'target': 59, 'stop': 60, 'time': 23, 'open': 10}
+  wave 3, stop at wave 1 start, K=3    n= 351 win=59% net=+3.32% H1=+4.99% H2=+1.86% days=115 {'target': 142, 'stop': 79, 'time': 108, 'open': 22}
+  counted (38.2-78.6% pullback above wave 1 start) n= 264 win=47% net=+1.11% H1=+2.61% H2=-0.25% | rest n= 744 net=+1.26% H1=+1.51% H2=+1.01% | p=0.565
+  no-count twin, K=2                   n=1666 win=51% net=+0.41% H1=+0.65% H2=+0.19% days=39 {'target': 976, 'stop': 559, 'time': 99, 'open': 32}
+  wave 3 breakout, K=2                 n= 608 win=48% net=+0.62% H1=+0.74% H2=+0.52% days=54 {'target': 263, 'stop': 299, 'time': 28, 'open': 18}
+  no-count twin, K=4                   n= 714 win=55% net=+1.82% H1=+3.55% H2=+0.33% days=81 {'target': 364, 'stop': 172, 'time': 144, 'open': 34}
+  wave 3 breakout, K=4                 n= 277 win=54% net=+3.85% H1=+6.81% H2=+1.16% days=112 {'target': 93, 'stop': 92, 'time': 70, 'open': 22}
+
+real	0m38.876s
+user	0m38.495s
+sys	0m0.281s
